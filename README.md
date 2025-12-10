@@ -31,6 +31,10 @@ cd experiments
 python experience_pygame_3d.py  # Expérience Pygame 3D avec PyOpenGL
 ```
 
+# Le code python fourni s'inspire des deux tutoriels youtube suivants : 
+
+-   https://www.youtube.com/watch?v=R4n4NyDG2hI&list=PLQVvvaa0QuDdfGpqjkEJSeWKGCP31__wD
+-   https://www.youtube.com/watch?v=R4n4NyDG2hI&list=PLQVvvaa0QuDdfGpqjkEJSeWKGCP31__wD
 Le script génère un graphique sauvegardé au format PNG.
 
 
